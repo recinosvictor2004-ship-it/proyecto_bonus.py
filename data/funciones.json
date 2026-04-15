@@ -1,0 +1,18 @@
+{
+    "1": {
+        "cod_pelicula": "1",
+        "sala": "3",
+        "hora": "15:15",
+        "total_sillas": 100,
+        "sillas_ocupadas": [
+            33
+        ]
+    },
+    "2": {
+        "cod_pelicula": "2",
+        "sala": "13",
+        "hora": "17:10",
+        "total_sillas": 100,
+        "sillas_ocupadas": []
+    }
+}
